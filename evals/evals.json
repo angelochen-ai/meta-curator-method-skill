@@ -1,0 +1,23 @@
+{
+  "skill_name": "meta-curator-method",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想做一个 300 平米、预算 30 万的北交大校庆展，面向学生、校友和公众，帮我生成 A/B/C 三套策展方案。",
+      "expected_output": "Returns three strategically distinct plans: balanced, cost-first, and immersive; includes requirement assumptions, narrative structure, exhibit ideas, risks, scoring, and evidence references.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "在已选方案 A 的基础上，增强互动体验但不要明显超预算，输出修改摘要。",
+      "expected_output": "Produces an edited_plan-oriented lightweight change summary with score deltas, changed sections, budget/risk/exhibit deltas, and does not overwrite original A/B/C drafts.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "把这个初步方案终稿深化成完整策划案，包含展厅章节、展项装置、效果图提示词和实施风险。",
+      "expected_output": "Produces a detailed_proposal with hall_sections, exhibit_devices, image_prompt plus placeholders only, implementation notes, risk notes, and final report-ready structure.",
+      "files": []
+    }
+  ]
+}
